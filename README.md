@@ -1,6 +1,17 @@
 # YouTube – Warder Evolution
 
-## Aktuálne stabilné vydanie
+> **Media Portal Warder Evolution – aktuálny spoločný plugin**
+>
+> Tento samostatný plugin bol začlenený do Media Portálu. Nové inštalácie a aktualizácie smerujú na [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution) · [Centrum sťahovania](https://warder-evolution.eu/mediaportal.html#download). Pôvodný repozitár, vydania a aktualizačné adresy zostávajú dočasne funkčné pre existujúcich používateľov.
+>
+> **EN:** New installations and updates use [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution). Legacy releases and update routes remain available during the transition.
+>
+> **DE:** Neue Installationen und Updates über [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution); die bisherigen Downloads bleiben während des Übergangs verfügbar.
+>
+> **RU:** Новые установки и обновления доступны в [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution); старые выпуски и адреса обновлений сохраняются на переходный период.
+
+
+## Archív samostatného pluginu
 
 **1.0.19** · [GitHub vydanie](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases/tag/youtube-warder-v1.0.19) · [Stiahnuť IPK](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases/download/youtube-warder-v1.0.19/enigma2-plugin-extensions-youtube-warder-evolution_1.0.19_all.ipk).
 
