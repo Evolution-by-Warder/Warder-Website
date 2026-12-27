@@ -141,7 +141,7 @@
         if (runtime) {
           downloadTitle.append(element('br'));
           labels.runtime.forEach((text, i) => {
-            const copy = element('span', langs[i], text + ': ' + runtimeVersion);
+            const copy = element('span', langs[i], (product.dataset.runtimeComponent ? product.dataset.runtimeComponent + ' · ' : '') + text + ': ' + runtimeVersion);
             copy.lang = langs[i];
             downloadTitle.append(copy);
           });
