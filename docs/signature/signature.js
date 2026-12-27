@@ -141,7 +141,7 @@
         if (runtime) {
           downloadTitle.append(element('br'));
           labels.runtime.forEach((text, i) => {
-            const copy = element('span', langs[i], (product.dataset.runtimeComponent ? product.dataset.runtimeComponent + ' · ' : '') + text + ': ' + runtimeVersion);
+            const copy = element('span', langs[i], (product.dataset.runtimeComponent ? product.dataset.runtimeComponent + ' · ' : '') + text + ': ' + runtimeVersion + (product.dataset.runtimeSecondary ? ' · ' + product.dataset.runtimeSecondary : ''));
             copy.lang = langs[i];
             downloadTitle.append(copy);
           });
@@ -153,7 +153,7 @@
           const detail = product.querySelector('.module-copy h3 a').getAttribute('href') + '#download';
           const links = element('div', 'row-links');
           links.append(link(detail, 'notes'), link(repo + '/blob/main/' + runtimePath + 'manifest.json', 'integrity'), link(repo + '/blob/main/' + runtimePath + 'manifest.sig', 'signature'));
-          update.append(nameWithVersion(product.dataset.newsTitle || name, runtimeVersion), links);
+          update.append(nameWithVersion(product.dataset.newsTitle || name, runtimeVersion + (product.dataset.runtimeSecondary ? ' · ' + product.dataset.runtimeSecondary : '')), links);
         } else {
           update.append(nameWithVersion(product.dataset.newsTitle || name), link(release, 'notes'));
         }
