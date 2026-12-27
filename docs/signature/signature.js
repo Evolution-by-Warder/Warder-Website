@@ -77,6 +77,7 @@
     signature: ['Podpis', 'Signature', 'Signatur', 'Подпись'],
     docs: ['Dokumentácia', 'Documentation', 'Dokumentation', 'Документация'],
     notes: ['Poznámky k vydaniu', 'Release notes', 'Versionshinweise', 'Примечания к релизу'],
+    runtime: ['Aktualizácia v plugine', 'In-plugin update', 'Plugin-Update', 'Обновление в плагине'],
     gallery: ['Galéria na celej obrazovke', 'Fullscreen gallery', 'Vollbildgalerie', 'Полноэкранная галерея'],
     close: ['Zavrieť', 'Close', 'Schließen', 'Закрыть'],
     prev: ['Predchádzajúci obrázok', 'Previous image', 'Vorheriges Bild', 'Предыдущее изображение'],
@@ -120,23 +121,42 @@
         const release = repo + '/releases/tag/' + tag;
         const name = product.querySelector('.module-copy h3').textContent.trim();
         const version = product.querySelector('.ver').textContent.trim();
+        const runtimeVersion = product.dataset.runtimeVersion;
+        const runtimePath = product.dataset.runtimePath;
+        const runtime = runtimeVersion && runtimePath && /^v\d+\.\d+\.\d+$/.test(runtimeVersion) && runtimePath === 'plugin/update/runtime/';
         const row = element('article', 'download-row');
         row.style.setProperty('--accent', product.style.getPropertyValue('--accent'));
         const customLogo = product.querySelector('template.download-art')?.content.querySelector('img');
         const logo = (customLogo || product.querySelector('.original-art')).cloneNode(false);
         logo.className = '';
         logo.alt = '';
-        const nameWithVersion = (label = name) => {
+        const nameWithVersion = (label = name, shown = version) => {
           const title = element('h3', '', label + ' ');
-          title.append(element('span', 'ver', version));
+          title.append(element('span', 'ver', shown));
           return title;
         };
         const actions = element('div', 'row-links');
         actions.append(link(ipk, 'download'), link(release, 'release'), link(prefix + tag + '/manifest.json', 'integrity'), link(prefix + tag + '/manifest.sig', 'signature'), link(repo + '#readme', 'docs'));
-        row.append(logo, nameWithVersion(), actions);
+        const downloadTitle = nameWithVersion(name, runtime ? 'IPK ' + tag : version);
+        if (runtime) {
+          downloadTitle.append(element('br'));
+          labels.runtime.forEach((text, i) => {
+            const copy = element('span', langs[i], text + ': ' + runtimeVersion);
+            copy.lang = langs[i];
+            downloadTitle.append(copy);
+          });
+        }
+        row.append(logo, downloadTitle, actions);
         downloads.append(row);
         const update = element('article', 'update-row');
-        update.append(nameWithVersion(product.dataset.newsTitle || name), link(release, 'notes'));
+        if (runtime) {
+          const detail = product.querySelector('.module-copy h3 a').getAttribute('href') + '#download';
+          const links = element('div', 'row-links');
+          links.append(link(detail, 'notes'), link(repo + '/blob/main/' + runtimePath + 'manifest.json', 'integrity'), link(repo + '/blob/main/' + runtimePath + 'manifest.sig', 'signature'));
+          update.append(nameWithVersion(product.dataset.newsTitle || name, runtimeVersion), links);
+        } else {
+          update.append(nameWithVersion(product.dataset.newsTitle || name), link(release, 'notes'));
+        }
         updates.append(update);
       }
     }
