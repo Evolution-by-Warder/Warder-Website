@@ -1,1 +1,1 @@
-Pre zostavovanie balíkov platí [záväzná ochrana IPK](docs/IPK-BUILD-POLICY.md). Tento verejný repozitár nemá vlastný build. Vydávanie zostáva v existujúcom Warder Publisheri.
+Tento repozitár je zdrojom oficiálnej webovej stránky Warder Evolution. Samostatný plugin YouTube je ukončený; nepublikujte tu žiadny IPK ani aktualizáciu samostatného pluginu. Zachovajte aktuálny obsah webu, CNAME, podmienky a ochranu súkromia.
