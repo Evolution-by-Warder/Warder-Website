@@ -58,8 +58,8 @@ YouTube позволяет искать и воспроизводить виде
 
 [Produktová stránka, galéria a návody](https://warder-evolution.eu/youtube-warder.html)
 
-## Inštalácia
+## Aktuálna inštalácia
 
-Stiahnite aktuálny balík IPK pre Enigma2. Na existujúcej inštalácii môžete použiť integrovanú kontrolu aktualizácií. Po inštalácii alebo aktualizácii reštartujte grafické rozhranie prijímača.
+Nové inštalácie a ďalšie aktualizácie patria do Media Portálu: [podpísaný základný IPK Media Portal 1.0.2](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution/releases/tag/v1.0.2). Po inštalácii základného balíka pokračujte zabudovaným aktualizátorom Media Portal. Samostatné staré IPK a ich aktualizačné adresy zostávajú iba na kompatibilný prechod a historickú obnovu, nie ako aktuálne samostatné vydanie.
 
 [Predchádzajúce vydania a poznámky](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases)
