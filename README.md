@@ -1,21 +1,21 @@
-# YouTube – Warder Evolution
+# Warder Evolution – Website
 
 > **Media Portal Warder Evolution – aktuálny spoločný plugin**
 >
-> Tento samostatný plugin bol začlenený do Media Portálu. Nové inštalácie a aktualizácie smerujú na [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution) · [Centrum sťahovania](https://warder-evolution.eu/mediaportal.html#download). Pôvodný repozitár, vydania a aktualizačné adresy zostávajú dočasne funkčné pre existujúcich používateľov.
+> Tento samostatný plugin bol začlenený do Media Portálu. Nové inštalácie a aktualizácie smerujú na [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution) · [Centrum sťahovania](https://warder-evolution.eu/mediaportal.html#download). Tento repozitár je teraz zdrojom oficiálnej webovej stránky. Samostatný YouTube plugin je ukončený a jeho samostatné aktualizácie už nie sú ponúkané.
 >
-> **EN:** New installations and updates use [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution). Legacy releases and update routes remain available during the transition.
+> **EN:** New installations and updates use [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution). The standalone YouTube plugin has been retired; this repository now hosts the official website. No standalone updates are offered.
 >
-> **DE:** Neue Installationen und Updates über [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution); die bisherigen Downloads bleiben während des Übergangs verfügbar.
+> **DE:** Neue Installationen und Updates über [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution); das eigenständige YouTube-Plugin ist eingestellt; dieses Repository enthält jetzt die offizielle Website. Es werden keine separaten Updates angeboten.
 >
-> **RU:** Новые установки и обновления доступны в [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution); старые выпуски и адреса обновлений сохраняются на переходный период.
+> **RU:** Новые установки и обновления доступны в [Media Portal](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution); отдельный плагин YouTube больше не поддерживается; этот репозиторий содержит официальный сайт. Отдельные обновления не предлагаются.
 
 
-## Archív samostatného pluginu
+## Oficiálna stránka
 
-Historický samostatný archív: **1.0.19** · [GitHub vydanie](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases/tag/youtube-warder-v1.0.19) · [Stiahnuť IPK](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases/download/youtube-warder-v1.0.19/enigma2-plugin-extensions-youtube-warder-evolution_1.0.19_all.ipk).
+[warder-evolution.eu](https://warder-evolution.eu/) · [YouTube – informácie o pôvodnom module](https://warder-evolution.eu/youtube.html) · [Ochrana súkromia](https://warder-evolution.eu/privacy.html) · [Podmienky](https://warder-evolution.eu/terms.html).
 
-## Čo plugin dokáže
+## Pôvodný modul YouTube – archívne informácie
 
 YouTube prináša vyhľadávanie a prehrávanie videí priamo do prijímača Enigma2. Rozhranie je navrhnuté na veľkú obrazovku a diaľkové ovládanie. Na prehliadanie verejného obsahu účet nepotrebuješ.
 
@@ -60,6 +60,5 @@ YouTube позволяет искать и воспроизводить виде
 
 ## Aktuálna inštalácia
 
-Nové inštalácie a ďalšie aktualizácie patria do Media Portálu: [podpísaný základný IPK Media Portal 1.0.2](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution/releases/tag/v1.0.2). Po inštalácii základného balíka pokračujte zabudovaným aktualizátorom Media Portal. Samostatné staré IPK a ich aktualizačné adresy zostávajú iba na kompatibilný prechod a historickú obnovu, nie ako aktuálne samostatné vydanie.
+Nové inštalácie a ďalšie aktualizácie patria do Media Portálu: [podpísaný základný IPK Media Portal 1.0.2](https://github.com/Evolution-by-Warder/Media-Portal-Warder-Evolution/releases/tag/v1.0.2). Po inštalácii základného balíka pokračujte zabudovaným aktualizátorom Media Portal. Samostatné staré IPK a aktualizácie boli ukončené. Archívne informácie a história Git zostávajú zachované.
 
-[Predchádzajúce vydania a poznámky](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases)
