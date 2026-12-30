@@ -13,7 +13,7 @@
 
 ## Archív samostatného pluginu
 
-**1.0.19** · [GitHub vydanie](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases/tag/youtube-warder-v1.0.19) · [Stiahnuť IPK](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases/download/youtube-warder-v1.0.19/enigma2-plugin-extensions-youtube-warder-evolution_1.0.19_all.ipk).
+Historický samostatný archív: **1.0.19** · [GitHub vydanie](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases/tag/youtube-warder-v1.0.19) · [Stiahnuť IPK](https://github.com/Evolution-by-Warder/YouTube-Warder-Evolution/releases/download/youtube-warder-v1.0.19/enigma2-plugin-extensions-youtube-warder-evolution_1.0.19_all.ipk).
 
 ## Čo plugin dokáže
 
