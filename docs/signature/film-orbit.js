@@ -11,6 +11,7 @@
     star:["M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"],
     portal:["M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z","M2.5 12h19M12 2c-4.1 3.8-4.1 16.2 0 20m0-20c4.1 3.8 4.1 16.2 0 20","M10 8l6 4-6 4Z"],
     iptv:["M3 5h18v13H3zM8 21h8M12 18v3","M10 8.5l5 3.5-5 3.5z"],
+    stalker:["M3 4h18v13H3zM8 21h8M12 17v4","M6 8h3v3H6zM15 8h3v3h-3zM9 9.5h6M12 10v4"],
     world:["M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z","M2 12h20M12 2c-4.5 4-4.5 16 0 20m0-20c4.5 4 4.5 16 0 20","M4.6 6.3a16 16 0 0 0 14.8 0M4.6 17.7a16 16 0 0 1 14.8 0"],
     camera:["M3 7h12v10H3zM15 10l6-3v10l-6-3z","M7 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4"],
     microphone:["M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0zM5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8"],
@@ -84,6 +85,7 @@
   }
   const moons=[
     {id:"iptv",names:["IPTV","IPTV","IPTV","IPTV"],icon:"iptv",accent:"#f8bf5f"},
+    {id:"stalker",names:["Stalker","Stalker","Stalker","Stalker"],icon:"stalker",accent:"#f19d76"},
     {id:"youtube",names:["YouTube","YouTube","YouTube","YouTube"],icon:"play",accent:"#ff6565"},
     {id:"worldtv",names:["World TV","World TV","World TV","World TV"],icon:"world",accent:"#68c5ff"},
     {id:"webcams",names:["Webkamery","Webcams","Webcams","Веб-камеры"],icon:"camera",accent:"#9de4d0"},

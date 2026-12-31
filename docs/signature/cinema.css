@@ -568,7 +568,7 @@
   .film-orbit .orbit-plane:not(.community-orbit-plane) .planet-link::after{width:115%;}
 }
 
-/* Product solar system — four coloured planets, six moons of Media Portal,
+/* Product solar system — four coloured planets, seven moons of Media Portal,
    and the four independent, smaller community planets on the outer orbit. */
 .film-orbit {
   --moon-period:20s;
